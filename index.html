@@ -3,8 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BAIRAGI.RB | Rohit Bairagi — Cybersecurity Portfolio</title>
-<meta name="description" content="BAIRAGI.RB — Rohit Bairagi's cybersecurity portfolio. Network security, OSINT, port scanning, and the BAIRAGI SCANNER Android toolkit. APCSIP-2026 Amroha Police Cyber Cell intern.">
+<title>BAIRAGI.RB | Rohit Bairagi — Cybersecurity, AI & Development Portfolio</title>
+<meta name="description" content="Rohit Bairagi — B.Tech Computer Science student focused on cybersecurity, VAPT, network security, Python, AI projects and web development. Explore projects, internship experience and certifications.">
+<meta name="keywords" content="Rohit Bairagi, cybersecurity, VAPT, ethical hacking, SOC analyst, network security, Python, AI projects, web development, portfolio">
+<meta name="author" content="Rohit Bairagi">
+<meta name="theme-color" content="#0A0E14">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rohit Bairagi | Cybersecurity & AI Portfolio">
+<meta property="og:description" content="Cybersecurity, VAPT, networking, Python and AI projects by Rohit Bairagi.">
+<meta property="og:url" content="https://rajbairagi121314-commits.github.io/bairagi-rb-portfolio/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://rajbairagi121314-commits.github.io/bairagi-rb-portfolio/">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap');
 
@@ -85,6 +94,12 @@
   :focus-visible{ outline: 2px solid var(--amber); outline-offset: 3px; }
 
   .wrap{ max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .hero-action{display:inline-flex;align-items:center;justify-content:center;padding:9px 14px;border:1px solid var(--cyan);border-radius:4px;font:500 12px var(--mono);color:var(--cyan);background:rgba(79,209,197,.06)}
+  .hero-action.primary{border-color:var(--amber);color:var(--amber);background:rgba(255,176,32,.07)}
+  .hero-action:hover{transform:translateY(-2px);text-decoration:none;filter:brightness(1.15)}
+  @media(max-width:420px){.wrap{padding-left:16px;padding-right:16px}.contact-value{overflow-wrap:anywhere}}
+
 
   /* ---------- NAV ---------- */
   nav{
@@ -356,7 +371,7 @@
 <nav>
   <div class="wrap">
     <div class="nav-id">bairagi.rb@core:~$</div>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
     <div class="nav-links" id="navLinks">
       <a href="#about">about</a>
       <a href="#skills">skills</a>
@@ -382,6 +397,12 @@
         <div class="line out">seeking internship — vulnerability assessment &amp; cyber threat analysis<span class="caret"></span></div>
       </div>
     </div>
+    <div class="hero-actions">
+      <a class="hero-action primary" href="#projects">Explore Projects ↓</a>
+      <a class="hero-action" href="#contact">Contact Me</a>
+      <a class="hero-action" href="https://github.com/rajbairagi121314-commits" target="_blank" rel="noopener">GitHub Profile ↗</a>
+      <a class="hero-action" href="Rohit_Bairagi_Resume.pdf" download>Download Resume ↓</a>
+    </div>
 
     <div class="radar-row reveal">
       <div class="radar" aria-hidden="true">
@@ -395,8 +416,8 @@
 
     <h1 class="hero-name">Rohit <span class="amber">Bairagi</span></h1>
     <div class="brand-tag">BAIRAGI.RB</div>
-    <div class="hero-title">Ethical Hacking · Network Security · OSINT</div>
-    <p class="hero-desc">Computer Science undergraduate with hands‑on training in ethical hacking, network security, and OSINT, plus a completed cybersecurity internship with Amroha Police. Looking to apply practical VAPT and threat-analysis skills on a government or industry security team.</p>
+    <div class="hero-title">Cybersecurity · AI Applications · Web Development</div>
+    <p class="hero-desc">Computer Science undergraduate with training in ethical hacking, network security and OSINT, plus a completed cybersecurity internship with Amroha Police. Building practical security tools and exploring AI-enabled and full-stack applications. Open to entry-level opportunities across cybersecurity, AI and web development.</p>
     <div class="hero-links">
       <a href="mailto:ravivaishanavhack@gmail.com">email</a>
       <a href="https://linkedin.com/in/rohit-bairagi-8a3752276" target="_blank" rel="noopener">linkedin</a>
@@ -414,13 +435,14 @@
     <div class="about-grid">
       <div>
         <p>I'm a Computer Science undergraduate focused on offensive and defensive security fundamentals — vulnerability assessment, OSINT, and network monitoring. I learn by building small tools and working real cases, not just reading theory.</p>
-        <p>Recently completed a cybersecurity internship with Amroha Police, working cybercrime cases, basic digital forensics, and cyber law enforcement practices. Active in CTF competitions and continuing to build a portfolio of practical security tools.</p>
+        <p>Completed the APCSIP‑2026 cybersecurity internship with Amroha Police and participated in the Flag Hunter 2.1 CTF. Alongside security, I build Python applications and explore AI-enabled, full-stack projects. I am seeking entry-level opportunities where I can contribute across cybersecurity, AI and web development while continuing to strengthen my engineering fundamentals.</p>
       </div>
       <div class="field-table">
         <div class="field-row"><span>institution</span><span> :University College of Engineering, Banswara</span></div>
-        <div class="field-row"><span>focus</span><span>: Computer Science</span></div>
+        <div class="field-row"><span>focus</span><span>: Cybersecurity · AI · Web Development</span></div>
         <div class="field-row"><span>location</span><span>: Jhalawar, Rajasthan</span></div>
         <div class="field-row"><span>coursework</span><span> : Networks · Security · OS · Python · Linux</span></div>
+        <div class="field-row"><span>career target</span><span>: VAPT · SOC · AI / Python · Web</span></div>
       </div>
     </div>
   </div>
@@ -434,6 +456,8 @@
       <div class="scan-head"><span>skill</span><span>state</span><span>category</span></div>
       <div class="scan-row"><span>Python</span><span class="state-open">open</span><span>language</span></div>
       <div class="scan-row"><span>HTML</span><span class="state-open">open</span><span>language</span></div>
+      <div class="scan-row"><span>AI Application Projects</span><span class="state-open">active</span><span>AI / development</span></div>
+      <div class="scan-row"><span>Full-Stack Project Development</span><span class="state-open">active</span><span>development</span></div>
       <div class="scan-row"><span>Ethical Hacking</span><span class="state-open">open</span><span>cybersecurity</span></div>
       <div class="scan-row"><span>OSINT</span><span class="state-open">open</span><span>cybersecurity</span></div>
       <div class="scan-row"><span>Vulnerability Assessment</span><span class="state-open">open</span><span>cybersecurity</span></div>
@@ -445,7 +469,7 @@
       <div class="scan-row"><span>Cisco Packet Tracer</span><span class="state-open">open</span><span>tool</span></div>
       <div class="scan-row"><span>Linux</span><span class="state-open">open</span><span>tool</span></div>
     </div>
-    <div class="scan-note">areas of interest: VAPT · web application security · OSINT · network monitoring &amp; security · cyber threat analysis</div>
+    <div class="scan-note">career interests: VAPT · SOC operations · web application security · OSINT · network monitoring · Python automation · AI-enabled applications · web development</div>
   </div>
 </section>
 
@@ -577,7 +601,7 @@
         <div class="contact-value"><a href="https://tryhackme.com/p/BAIRAGI" target="_blank" rel="noopener">/p/BAIRAGI</a></div>
       </div>
     </div>
-    <div class="foot-note">BAIRAGI.RB ·  Jhalawar, Rajasthan · last updated 2026</div>
+    <div class="foot-note">BAIRAGI.RB · Rohit Bairagi · Jhalawar, Rajasthan · Updated December 2026</div>
   </div>
 </footer>
 
